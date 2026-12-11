@@ -8,13 +8,31 @@ Necesitás permiso para editar embudos. Si sólo podés consultar el tablero, pe
   <Step title="Abrí la configuración">Entrá a **Embudo**, elegí el embudo y seleccioná **Configurar embudo**.</Step>
   <Step title="Definí las etapas">Editá sus nombres. Usá **Agregar etapa** para sumar una y los controles de subir y bajar para ordenar el recorrido.</Step>
   <Step title="Elegí dónde atiende una persona">Marcá **Atención humana · IA en pausa** en las etapas que requieren intervención del equipo.</Step>
-  <Step title="Revisá los datos necesarios">Si tu operación usa campos obligatorios, indicá sus nombres separados por comas. Las oportunidades deben tener esos datos para ingresar a la etapa.</Step>
+  <Step title="Definí qué datos exige cada etapa">Completá **Campos obligatorios separados por comas** sólo si querés exigir datos adicionales para mover una oportunidad a esa etapa.</Step>
   <Step title="Guardá los cambios">Revisá el orden y hacé clic en **Guardar**.</Step>
 </Steps>
 
+## Qué significa cada campo en blanco
+
+| Campo | Para qué sirve | Cuándo dejarlo en blanco |
+| --- | --- | --- |
+| **Nombre de etapa** | Es el título de una columna del tablero. | Cada etapa necesita un nombre para guardar. |
+| **Campos obligatorios separados por comas** | Define qué datos personalizados debe tener una oportunidad para que el equipo o la IA pueda moverla a esa etapa. Escribí los nombres de los campos, separados por comas. | Dejalo vacío si la etapa puede recibir oportunidades sin datos adicionales. |
+| **Nombre del nuevo embudo** | Crea otro tablero con **Crear embudo**. | Dejalo vacío si sólo estás editando las etapas del embudo actual. Guardá esos cambios con **Guardar**. |
+
+## Ejemplo de campos obligatorios
+
+En la etapa **Propuesta enviada**, escribí `Número de propuesta, Medio de envío` en **Campos obligatorios separados por comas** y guardá la configuración.
+
+1. Abrí la ficha de una oportunidad y buscá los campos **Número de propuesta** y **Medio de envío**.
+2. Ingresá los valores, por ejemplo, «PROP-018» y «Correo electrónico». Guardá la oportunidad.
+3. Mové la tarjeta a **Propuesta enviada**. Si falta alguno de los dos valores, Nexo bloquea ese movimiento.
+
+Los valores se guardan en cada oportunidad. En la configuración de la etapa sólo escribís los nombres de los datos que querés pedir.
+
 ## Crear otro embudo
 
-En **Configurar embudo**, completá **Nombre del nuevo embudo** y seleccioná **Crear embudo**. Después agregá y ordená sus etapas.
+Completá **Nombre del nuevo embudo** y seleccioná **Crear embudo**. Después agregá y ordená sus etapas.
 
 ## Ejemplo para ventas
 
