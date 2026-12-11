@@ -93,6 +93,7 @@
             "icon": "columns-3",
             "pages": [
               "embudo/introduccion",
+              "embudo/seguir-una-oportunidad",
               "embudo/configurar-etapas",
               "embudo/gestionar-oportunidades",
               "embudo/movimiento-ia"
